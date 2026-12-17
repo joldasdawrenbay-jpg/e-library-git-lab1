@@ -1,0 +1,8 @@
+* {box-sizing: border-box;}
+body {margin: 0; font-family: Arial, sans-serif; color: #1b2d44; background: #f1f6fa;}
+header {padding: 34px; text-align: center; color: white; background: #173c65;}
+header h1 {margin-bottom: 5px;}
+nav a {color: white; font-weight: 700; padding: 10px;}
+main {max-width: 800px; margin: 30px auto; padding: 0 16px;}
+.card {background: white; padding: 25px; border-radius: 14px; box-shadow: 0 3px 14px #d9e2e9;}
+footer {text-align: center; padding: 18px; color: #576578;}
